@@ -1,1 +1,0 @@
-{"frames":[],"message":"Error: unexpected symbol in:\n\"  summarize(coef(lm(number_collisions ~ light_score, data = joined))[[\"light_score\"]]\nslope\"\n"}

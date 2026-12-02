@@ -1,8 +1,0 @@
-"0","first_nine <- joined %>% slice_head(n=9)
-check <- coef(lm(number_collisions ~ light_score, data = first_nine))[[""light_score""]]
-check
-"
-"1","[1]"
-"1"," 0.3472222"
-"1","
-"

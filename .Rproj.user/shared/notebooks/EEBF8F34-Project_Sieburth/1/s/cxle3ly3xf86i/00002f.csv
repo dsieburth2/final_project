@@ -1,6 +1,0 @@
-"0","slope <- joined %>%
-"
-"2","Error: unexpected symbol in:
-""  summarize(coef(lm(number_collisions ~ light_score, data = joined))[[""light_score""]]
-slope""
-"
